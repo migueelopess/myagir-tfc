@@ -17,6 +17,16 @@ O myAGIR é a aplicação móvel do AGIR, a plataforma de gestão da qualidade d
 
 O código da aplicação e do backend não está aqui. Pertence à IQA e fica num repositório privado, como define o acordo entre a IQA e a Universidade Lusófona (a adenda ao protocolo, em anexo no relatório).
 
+## Como surgiu este repositório
+
+Este repositório foi criado a 12/12/2026. Até aí, todo o trabalho (código, relatório, documentação e tarefas) estava num só repositório, privado, que o orientador acompanha. A adenda ao protocolo entre a IQA e a Universidade Lusófona, assinada a 02/12/2026, veio definir que o código pertence à IQA e não é partilhado. Por isso, quando a coordenação pediu os repositórios na organização do DEISI, criei este repositório com tudo o que pode ser público e copiei para cá o histórico do trabalho, com as datas originais:
+
+- as tarefas (issues), com os mesmos números e, no fim de cada uma, as datas em que foi criada e fechada;
+- o registo semanal de atividades, escrito ao longo do trabalho;
+- a lista dos commits do código, com as datas.
+
+O trabalho foi feito ao longo do semestre; a 12/12 mudou só o sítio onde é mostrado. O orientador, Prof. Martijn Kuipers, tem acesso ao repositório original e acompanhou o trabalho em reuniões regulares (19/10, 02/11, 17/11 e 03/12/2026), pelo que pode confirmar este histórico.
+
 ## Ligações
 
 | | |
@@ -39,7 +49,7 @@ Os números entre parênteses nos documentos (por exemplo, #24) são as tarefas 
 
 ## Tarefas e quadro
 
-As tarefas estão nas [issues](https://github.com/migueelopess/myagir-tfc/issues) deste repositório, com etiquetas, uma milestone por entrega e um prazo na primeira linha de cada uma. Cada reunião com o orientador tem uma issue, com os temas a levar e as notas do que foi dito. As issues até 12/12/2026 foram copiadas do repositório do código, com os mesmos números; a partir daí são criadas aqui.
+As tarefas estão nas [issues](https://github.com/migueelopess/myagir-tfc/issues) deste repositório e no [quadro do trabalho](https://github.com/users/migueelopess/projects/2), com etiquetas, uma milestone por entrega e um prazo na primeira linha de cada uma. Cada reunião com o orientador tem uma issue, com os temas a levar e as notas do que foi dito. As issues até 12/12/2026 foram copiadas do repositório do código, com os mesmos números; a partir daí são criadas aqui.
 
 ## Entregas
 
