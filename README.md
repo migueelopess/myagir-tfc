@@ -33,7 +33,7 @@ O trabalho foi feito ao longo do semestre; a 12/12 mudou só o sítio onde é mo
 |---|---|
 | Página do projeto | https://migueelopess.github.io/myagir-landing-page/ |
 | Backend (verificação) | https://tfc.myagir.pt/api/health |
-| Vídeo da 1.ª entrega | (a acrescentar) |
+| Vídeo da 1.ª entrega | https://youtu.be/znitLyfINGU |
 
 ## Conteúdo
 
