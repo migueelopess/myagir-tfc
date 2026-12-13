@@ -51,6 +51,15 @@ Os números entre parênteses nos documentos (por exemplo, #24) são as tarefas 
 
 As tarefas estão nas [issues](https://github.com/migueelopess/myagir-tfc/issues) deste repositório e no [quadro do trabalho](https://github.com/users/migueelopess/projects/2), com etiquetas, uma milestone por entrega e um prazo na primeira linha de cada uma. Cada reunião com o orientador tem uma issue, com os temas a levar e as notas do que foi dito. As issues até 12/12/2026 foram copiadas do repositório do código, com os mesmos números; a partir daí são criadas aqui.
 
+## Instalação e uso
+
+Nesta fase ainda não há uma versão da aplicação para instalar: a 1.ª entrega mostra o ambiente configurado e os primeiros resultados. O que já se pode usar:
+
+- o backend, publicado num servidor da IQA: abrir https://tfc.myagir.pt/api/health no browser, que responde "Olá Mundo";
+- a página do projeto, com os mockups dos ecrãs: https://migueelopess.github.io/myagir-landing-page/
+
+O instalável para Android (APK) e as instruções para o instalar e usar ficam para a 2.ª entrega (tarefas #11 e #21).
+
 ## Entregas
 
 | Entrega | Data | Estado |
